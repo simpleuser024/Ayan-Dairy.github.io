@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ur-Latn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f4c81">
+<title>Ayan Milk Shop – Doodh Stamp Card</title>
+<style>
+:root{--bg:#eef2f6;--card:#fff;--tx:#14202b;--mut:#6a7886;--bd:#dfe6ee;--ok:#12805c;--okbg:#dcf5ea;--x:#d1343b;--xbg:#fde4e5;--a:#2c7be5;--b:#8a4fe0;--pr:#0f4c81;--pr2:#2c7be5;--sh:0 6px 22px rgba(15,40,70,.09)}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1419;--card:#18212a;--tx:#ebf1f6;--mut:#94a3b1;--bd:#26323d;--ok:#5fd6a6;--okbg:#12362a;--x:#ff8a90;--xbg:#3d1c1f;--a:#6aa8ff;--b:#b693ff;--sh:none}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0}
+body{overflow-x:hidden;min-height:100dvh;background:var(--bg);color:var(--tx);font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+.wrap{max-width:620px;margin:auto;padding:0 14px 90px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px 2px}.top b{font-size:18px}.mut{color:var(--mut);font-size:12.5px}
+.ib{border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:12px;width:40px;height:40px;font-size:18px;cursor:pointer}
+.hero{border-radius:22px;padding:18px;color:#fff;box-shadow:var(--sh);position:relative;overflow:hidden;background:linear-gradient(135deg,var(--c1),var(--c2))}
+.hero:after{content:"🥛";position:absolute;right:-6px;bottom:-16px;font-size:92px;opacity:.15}
+.hero .l{font-size:12px;opacity:.85;text-transform:uppercase;letter-spacing:.5px}.hero .amt{font-size:34px;font-weight:800;margin:2px 0}
+.pill{display:inline-block;background:rgba(255,255,255,.2);border-radius:99px;padding:4px 11px;font-size:12.5px;margin:8px 6px 0 0}
+.nav{display:flex;justify-content:space-between;align-items:center;margin:16px 0 8px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:12px;box-shadow:var(--sh);margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.wd{text-align:center;font-size:11px;color:var(--mut)}
+.d{aspect-ratio:1/1.1;border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:12px;padding:3px;display:flex;flex-direction:column;align-items:center;font:inherit;cursor:pointer;position:relative}
+.d i{font-style:normal;font-size:11px;color:var(--mut);line-height:1.1;align-self:flex-start;padding-left:3px}.d svg{width:84%;margin-top:-1px}
+.d.t{border:2px solid var(--pr2)}.d.f{opacity:.4;cursor:default}.d.e{visibility:hidden}
+.d.has{background:var(--card)}
+.tabs{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--bd);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom);z-index:10}
+.tabs div{display:flex;width:100%;max-width:620px}.tab{flex:1;border:0;background:none;color:var(--mut);padding:9px 4px 8px;font:inherit;font-size:12px;cursor:pointer;border-top:3px solid transparent}
+.tab b{display:block;font-size:20px;line-height:1.2}.tab.on{color:var(--tx);font-weight:700}
+.ov{position:fixed;inset:0;background:rgba(5,15,25,.5);display:none;align-items:flex-end;justify-content:center;z-index:20}.ov.on{display:flex}
+.sheet{background:var(--card);width:100%;max-width:560px;border-radius:24px 24px 0 0;padding:16px 16px calc(18px + env(safe-area-inset-bottom));max-height:90vh;overflow:auto}
+@media(min-width:620px){.ov{align-items:center}.sheet{border-radius:24px}}
+.sh-h{display:flex;justify-content:space-between;align-items:center}.sh-h b{font-size:17px}
+.big{display:grid;place-items:center;height:150px;margin:6px 0}.big svg{height:140px;width:140px}.empty{width:120px;height:120px;border:3px dashed var(--bd);border-radius:50%;display:grid;place-items:center;color:var(--mut);font-size:12px;text-align:center}
+@keyframes thump{0%{transform:scale(2.2) rotate(-12deg);opacity:0}60%{transform:scale(.92);opacity:1}100%{transform:scale(1)}}.thump svg{animation:thump .38s ease-out}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0;justify-content:center}.chip{border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:99px;padding:8px 14px;font:inherit;cursor:pointer}.chip.on{background:var(--pr2);border-color:var(--pr2);color:#fff;font-weight:700}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}.btn{border:0;border-radius:14px;padding:14px;font:inherit;font-weight:700;cursor:pointer}
+.btn.ok{background:var(--ok);color:#fff}.btn.x{background:var(--xbg);color:var(--x)}.btn.g{background:var(--bg);color:var(--tx);border:1px solid var(--bd)}.btn.p{background:var(--pr2);color:#fff}.btn.w{background:#25d366;color:#fff}
+.row{display:flex;align-items:center;gap:12px}.dot{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-weight:800;color:#fff;flex:none}.row .n{flex:1}.row .v{font-weight:800;font-size:17px}
+h3{font-size:14px;margin:16px 2px 8px}input{font:inherit;color:var(--tx);background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:10px;width:100%;margin:4px 0 10px}label{font-size:12.5px;color:var(--mut)}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--tx);color:var(--bg);padding:9px 16px;border-radius:99px;font-size:13px;opacity:0;transition:.25s;pointer-events:none;z-index:30}.toast.on{opacity:1}
+.xl{display:inline-block;background:var(--xbg);color:var(--x);border-radius:8px;padding:2px 8px;margin:2px;font-size:12px}
+.grid{grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.d{min-width:0;overflow:hidden;aspect-ratio:1/1.12;padding:2px}.d svg{width:86%;height:auto}
+.btns{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+input{font-size:16px;min-width:0}.sheet{max-height:90dvh}.row .n{min-width:0}
+.wrap{width:100%;padding-left:clamp(8px,3vw,14px);padding-right:clamp(8px,3vw,14px);padding-bottom:100px}
+.tab small{display:block;font-size:10.5px;font-weight:600}
+.hero .amt{font-size:clamp(26px,8vw,34px)}.nav b{font-size:clamp(12px,3.6vw,15px);text-align:center;flex:1}.pill{font-size:clamp(11px,3.2vw,12.5px)}
+.sync{font:inherit;font-size:11.5px;border-radius:99px;padding:5px 10px;border:1px solid var(--bd);background:var(--card);cursor:pointer;white-space:nowrap}
+.sync.ok{color:var(--ok)}.sync.off{color:var(--mut)}.sync.pend{color:#b36b00}
+.top{gap:8px}.top b{font-size:clamp(15px,4.6vw,18px)}
+@media(max-width:380px){.chip{padding:7px 11px}.btn{padding:12px 8px}.d i{font-size:10px}}
+.gate{position:fixed;inset:0;background:linear-gradient(160deg,#0f4c81,#2c7be5 60%,#8a4fe0);display:none;place-items:center;z-index:50;padding:20px}.gate.on{display:grid}
+.gc{background:var(--card);border-radius:26px;padding:24px;width:100%;max-width:380px;text-align:center;display:grid;gap:12px;box-shadow:0 20px 60px rgba(0,0,0,.3)}.gc h2,.gc p{margin:0}.logo{font-size:46px}.gc input{text-align:center;font-size:20px;letter-spacing:4px;margin:0}
+.nb{position:fixed;left:50%;transform:translate(-50%,160%);bottom:calc(84px + env(safe-area-inset-bottom));width:min(92%,420px);background:var(--card);border:1px solid var(--bd);box-shadow:0 10px 30px rgba(0,0,0,.22);border-radius:16px;padding:10px 12px;display:flex;align-items:center;gap:8px;z-index:25;transition:.3s}.nb.on{transform:translate(-50%,0)}.nb span{flex:1;font-size:13px}.nb .btn{padding:9px 12px}
+.hero{backdrop-filter:blur(6px)}.hist div{padding:3px 0}.toast{bottom:calc(150px + env(safe-area-inset-bottom))}
+#print{display:none}
+@media print{body>*:not(#print){display:none!important}#print{display:block!important;color:#000;background:#fff;font:13px system-ui,sans-serif;padding:10px}#print h1{font-size:20px;margin:0 0 6px}#print table{width:100%;border-collapse:collapse;margin:8px 0}#print td,#print th{border:1px solid #999;padding:5px 8px;text-align:left}#print th{background:#eee}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><filter id="ink"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2"/></filter></svg>
+<div class="wrap"><div class="top"><div><b id="shop"></b><div class="mut">Doodh stamp card</div></div><div style="display:flex;gap:8px;align-items:center"><button class="sync" id="me" onclick="logout()"></button><button class="sync" id="sync" onclick="openCfg()"></button><button class="ib" onclick="openCfg()" aria-label="Settings">⚙️</button></div></div><div id="app"></div></div>
+<div class="tabs"><div id="tabs"></div></div>
+<div class="ov" id="ov" onclick="if(event.target===this)closeS()"><div class="sheet" id="sheet"></div></div>
+<div class="gate" id="gate"></div><div class="nb" id="nb"></div><div id="print"></div><div class="toast" id="toast"></div>
+<script>
+// ====== SYNC SETUP: apna Firebase Realtime Database link yahan daalein (README dekhein) ======
+const FIREBASE_URL='https://dairy-c0b4c-default-rtdb.firebaseio.com';
+const KEY='ayan-milk-card-v1',def={shop:'Ayan Milk Shop',rate:240,cycleDay:10,phoneD:'',phoneC:'',pinD:'',pinC:''};
+const R=[{k:'a',name:'Record 1',sub:'Aadha kg wala',def:0.5,c:'#2c7be5',c2:'#0f4c81',l:'1'},{k:'b',name:'Record 2',sub:'1 kg wala',def:1,c:'#8a4fe0',c2:'#4a2a9a',l:'2'}];
+const QTY=[0.5,1,1.5,2,2.5,3,4,5];
+function load(){try{const x=JSON.parse(localStorage.getItem(KEY));if(x&&x.days)return{cfg:{...def,...x.cfg},days:x.days,log:x.log||[]}}catch(e){}return{cfg:{...def},days:{},log:[]}}
+let D=load(),tab='a',off=0,selDate=null,sel={a:0.5,b:1},me=localStorage.getItem('ayan-milk-me')||'',unl=sessionStorage.getItem('ayan-milk-un')||'',pulled=0,rf='',rt='',gs='',gRole='',pendMsg='';
+const $=s=>document.querySelector(s),pad=n=>String(n).padStart(2,'0');
+const ds=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()),today=()=>ds(new Date());
+const kg=k=>k===0.5?'½':k===1.5?'1½':k===2.5?'2½':String(k),kgT=k=>kg(k)+' kg',rs=n=>'Rs '+Math.round(n).toLocaleString('en-PK');
+const fmt=(d,o)=>d.toLocaleDateString('en-GB',o),tm=t=>new Date(t).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});
+function save(){try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){toast('Save nahi hua – browser storage band hai')}}
+let room=localStorage.getItem('ayan-milk-room')||'',Q=[],lastW=0;try{Q=JSON.parse(localStorage.getItem('ayan-milk-q'))||[]}catch(e){}
+const syncOn=()=>!!FIREBASE_URL&&room.length>=8,base=()=>FIREBASE_URL.replace(/\/+$/,'')+'/milk/'+room;
+function saveQ(){try{localStorage.setItem('ayan-milk-q',JSON.stringify(Q))}catch(e){}}
+function setStat(t){const b=$('#sync');if(!b)return;b.className='sync '+t;b.textContent=t==='ok'?'● Sync ✓':t==='pend'?'● Net nahi · '+Q.length+' baqi':(syncOn()?'● …':'● Sirf is phone')}
+function push(m,path,body){if(!syncOn())return;Q.push({m,path,body});saveQ();lastW=Date.now();flush()}
+async function flush(){if(!syncOn()||flush.b)return;flush.b=1;try{while(Q.length){const o=Q[0],r=await fetch(base()+o.path+'.json',{method:o.m,body:o.m==='DELETE'?undefined:JSON.stringify(o.body)});if(!r.ok)throw 0;Q.shift();saveQ()}setStat('ok')}catch(e){setStat('pend')}flush.b=0}
+async function pull(){if(!syncOn()){if(!pulled){pulled=1;gate()}return setStat('off')}await flush();if(Q.length)return;const t0=Date.now();try{const r=await fetch(base()+'.json');if(!r.ok)throw 0;const x=await r.json();if(lastW>t0)return;
+ if(!x){if(Object.keys(D.days).length)await fetch(base()+'.json',{method:'PUT',body:JSON.stringify({cfg:cfgObj(),days:D.days,log:D.log})})}
+ else{x.cfg=x.cfg||{};x.days=x.days||{};let L=Object.values(x.log||{});
+ if(!localStorage.getItem('ayan-milk-m-'+room)){/* pehli baar: is phone/browser ka purana data bhi Firebase mein mila do */
+  for(const d in D.days)for(const k in D.days[d])if(!x.days[d]||!x.days[d][k]){(x.days[d]=x.days[d]||{})[k]=D.days[d][k];Q.push({m:'PUT',path:'/days/'+d+'/'+k,body:D.days[d][k]})}
+  for(const e of (D.log||[])){L.push(e);Q.push({m:'POST',path:'/log',body:e})}
+  let ch=0;['phoneD','phoneC','pinD','pinC'].forEach(c=>{if(!x.cfg[c]&&D.cfg[c]){x.cfg[c]=D.cfg[c];ch=1}});
+  if(ch)Q.push({m:'PUT',path:'/cfg',body:{...cfgObj(),...x.cfg}});
+  saveQ();localStorage.setItem('ayan-milk-m-'+room,'1');flush()}
+ D.days=x.days;D.log=L;D.cfg={...D.cfg,...x.cfg};try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}if(!$('#ov').classList.contains('on'))draw()}
+ pulled=1;setStat('ok');gate()}catch(e){setStat('pend')}}
+function cfgObj(){const c=D.cfg;return{shop:c.shop,rate:c.rate,cycleDay:c.cycleDay,phoneD:c.phoneD,phoneC:c.phoneC,pinD:c.pinD,pinC:c.pinC}}
+function pushCfg(){push('PUT','/cfg',cfgObj())}
+function syncField(){return FIREBASE_URL?'<label>Shared code (dono phones par bilkul same, 8+ harf/number)</label><input id="rm" value="'+room+'" autocapitalize="off" autocomplete="off" spellcheck="false">':'<div class="mut" style="margin-bottom:10px">Sync band hai. File ke upar FIREBASE_URL mein apna Firebase link daalein.</div>'}
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1900)}
+/* cycle: (aakhri din+1) se agle mahine ke aakhri din tak, jaise 11 se 10 */
+function cycle(o){const n=new Date(),c=+D.cfg.cycleDay||10;let m=n.getMonth();if(n.getDate()>c)m++;m+=o;return{s:new Date(n.getFullYear(),m-1,c+1),e:new Date(n.getFullYear(),m,c)}}
+function days(o){const{s,e}=cycle(o),a=[];for(let d=new Date(s);d<=e;d.setDate(d.getDate()+1))a.push(ds(d));return a}
+const get=(d,k)=>D.days[d]&&D.days[d][k];
+function stamp(s,date,sz,big){if(!s)return'';const ok=s.s==='d',col=ok?'#12805c':'#d1343b',rot=(+date.slice(8)*37%23)-11,f=big?' filter="url(#ink)"':'';
+ const m=ok?'<text x="50" y="33" font-size="11" font-weight="800" text-anchor="middle" fill="'+col+'" letter-spacing="1.5">DOODH</text><text x="50" y="62" font-size="'+(kg(s.kg).length>2?24:30)+'" font-weight="900" text-anchor="middle" fill="'+col+'">'+kg(s.kg)+'</text><text x="50" y="77" font-size="10" font-weight="800" text-anchor="middle" fill="'+col+'" letter-spacing="1">KG ✔ DIYA</text>'
+ :'<text x="50" y="62" font-size="48" font-weight="900" text-anchor="middle" fill="'+col+'">✕</text><text x="50" y="32" font-size="9.5" font-weight="800" text-anchor="middle" fill="'+col+'" letter-spacing="1">NAHI</text><text x="50" y="79" font-size="9.5" font-weight="800" text-anchor="middle" fill="'+col+'" letter-spacing="1">GAYA</text>';
+ return'<svg viewBox="0 0 100 100" width="'+sz+'" height="'+sz+'" style="transform:rotate('+rot+'deg)"><g'+f+'><circle cx="50" cy="50" r="46" fill="none" stroke="'+col+'" stroke-width="4"/><circle cx="50" cy="50" r="39.5" fill="none" stroke="'+col+'" stroke-width="1.6" stroke-dasharray="3 2.2"/>'+m+'</g></svg>'}
+function totals(o){return tf(days(o))}
+function tf(L){const r={};let t=0;R.forEach(x=>{r[x.k]={kg:0,n:0,x:[]};L.forEach(d=>{const s=get(d,x.k);if(s&&s.s==='d'){r[x.k].kg+=s.kg;r[x.k].n++}else if(s)r[x.k].x.push(d)});t+=r[x.k].kg});r.tot=t*D.cfg.rate;return r}
+function draw(){$('#me').textContent=me?'👤 '+me:'';const rec=R.find(x=>x.k===tab),tt=totals(off),{s,e}=cycle(off);$('#shop').textContent=D.cfg.shop;
+ $('#tabs').innerHTML=R.map(x=>'<button class="tab '+(tab===x.k?'on':'')+'" style="'+(tab===x.k?'border-top-color:'+x.c:'')+'" onclick="tab=\''+x.k+'\';draw()"><b>📅</b>'+x.name+'<small>'+x.sub+'</small></button>').join('')+'<button class="tab '+(tab==='h'?'on':'')+'" style="'+(tab==='h'?'border-top-color:var(--pr2)':'')+'" onclick="tab=\'h\';draw()"><b>🧾</b>Hisab<small>Total</small></button>';
+ const nav='<div class="nav"><button class="ib" onclick="off--;draw()">‹</button><b>'+fmt(s,{day:'numeric',month:'short'})+' – '+fmt(e,{day:'numeric',month:'short',year:'numeric'})+'</b><button class="ib" onclick="off++;draw()" '+(off>=0?'disabled style="opacity:.4"':'')+'>›</button></div>';
+ let h='';
+ if(tab==='h'){h+='<div class="hero" style="--c1:#0f4c81;--c2:#2c7be5"><div class="l">Kul hisab</div><div class="amt">'+rs(tt.tot)+'</div><span class="pill">'+kgT(tt.a.kg+tt.b.kg)+'</span><span class="pill">Rs '+D.cfg.rate+'/kg</span></div>'+nav+
+  R.map(x=>{const v=tt[x.k];return'<div class="card"><div class="row"><div class="dot" style="background:'+x.c+'">'+x.l+'</div><div class="n"><b>'+x.name+'</b> <span class="mut">· '+x.sub+'</span><div class="mut">'+kgT(v.kg)+' · '+v.n+' din doodh gaya</div></div><div class="v">'+rs(v.kg*D.cfg.rate)+'</div></div>'+(v.x.length?'<div class="mut" style="margin-top:8px">Nahi gaya ('+v.x.length+' din, bill mein shamil nahi):</div>'+v.x.map(d=>'<span class="xl">'+(+d.slice(8))+'/'+(+d.slice(5,7))+'</span>').join(''):'')+'</div>'}).join('')+
+  '<button class="btn w" style="width:100%" onclick="wa()">📲 Hisab dusre ko WhatsApp karein</button>'+custom()+'<h3>Data ka bachao</h3><div class="btns"><button class="btn g" onclick="backup()">⬇ Backup file</button><label class="btn g" style="text-align:center;cursor:pointer;color:var(--tx);font-size:15px">⬆ Restore<input type="file" accept=".json" style="display:none" onchange="restore(this)"></label></div><div class="mut" style="margin-top:8px">Data isi phone/browser mein save hota hai. Phone badalne ya browser data saaf karne se pehle Backup lein.</div>'}
+ else{const v=tt[rec.k],lead=(new Date(days(off)[0]+'T00:00').getDay()+6)%7,td=today();
+  h+='<div class="hero" style="--c1:'+rec.c2+';--c2:'+rec.c+'"><div class="l">'+rec.name+' · '+rec.sub+'</div><div class="amt">'+rs(v.kg*D.cfg.rate)+'</div><span class="pill">'+kgT(v.kg)+'</span><span class="pill">✔ '+v.n+' din</span><span class="pill">✕ '+v.x.length+' din nahi gaya</span></div>'+nav+
+  '<div class="card"><div class="grid">'+['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(x=>'<div class="wd">'+x+'</div>').join('')+Array(lead).fill('<div class="d e"></div>').join('')+
+  days(off).map(d=>{const s=get(d,rec.k);return'<button class="d '+(d===td?'t ':'')+(d>td?'f ':'')+(s?'has':'')+'" onclick="openDay(\''+d+'\')"><i>'+(+d.slice(8))+'</i>'+stamp(s,d,40)+'</button>'}).join('')+'</div></div><div class="mut" style="text-align:center">Din par tap karke stamp lagayein</div>'}
+ $('#app').innerHTML=h}
+function openDay(d,anim){if(d>today()||!me||unl!==me)return;selDate=d;const r=R.find(x=>x.k===tab),s=get(d,r.k);if(s&&s.kg&&!anim)sel[r.k]=s.kg;
+ $('#sheet').innerHTML='<div class="sh-h"><div><b>'+fmt(new Date(d+'T00:00'),{weekday:'long',day:'numeric',month:'short'})+'</b><div class="mut">'+r.name+' · '+r.sub+'</div></div><button class="ib" onclick="closeS()">✕</button></div><div class="big '+(anim?'thump':'')+'">'+(s?stamp(s,d,140,1):'<div class="empty">Stamp<br>nahi laga</div>')+'</div>'+
+ (s?'<div class="mut" style="text-align:center">'+tm(s.ts)+' · '+s.by+(s.n>1?' · <b>'+s.n+' bar badla gaya</b>':'')+'</div>':'')+
+ '<div class="chips">'+QTY.map(q=>'<button class="chip '+(sel[r.k]===q?'on':'')+'" onclick="sel.'+r.k+'='+q+';openDay(\''+d+'\',0)">'+kgT(q)+'</button>').join('')+'</div>'+
+ '<div class="mut" style="text-align:center;margin-bottom:6px">Stamp '+me+' ke naam se lagega</div>'+
+ '<div class="btns"><button class="btn ok" onclick="put(\''+d+'\',\'d\')">✔ Doodh diya</button><button class="btn x" onclick="put(\''+d+'\',\'x\')">✕ Nahi gaya</button></div>'+(s?'<button class="btn g" style="width:100%;margin-top:8px" onclick="del(\''+d+'\')">Stamp hata dein</button>':'')+hist(d,r.k);
+ $('#ov').classList.add('on')}
+function put(d,t){const k=tab,o=get(d,k);D.days[d]=D.days[d]||{};D.days[d][k]={s:t,kg:t==='d'?sel[k]:0,ts:Date.now(),by:me,n:(o?o.n:0)+1};save();push('PUT','/days/'+d+'/'+k,D.days[d][k]);addLog(d,k,t,D.days[d][k].kg);notify(d,k,t==='d'?'stamp':'x');if(navigator.vibrate)navigator.vibrate(18);draw();openDay(d,1);toast(t==='d'?'✔ Stamp lag gaya':'✕ Nahi gaya – save')}
+function del(d){if(!confirm('Is din ka stamp hata dein?'))return;if(D.days[d])delete D.days[d][tab];save();push('DELETE','/days/'+d+'/'+tab);addLog(d,tab,'del',0);notify(d,tab,'del');draw();closeS()}
+function closeS(){$('#ov').classList.remove('on')}
+function openCfg(){$('#sheet').innerHTML='<div class="sh-h"><b>Settings</b><button class="ib" onclick="closeS()">✕</button></div><label>Dukaan ka naam</label><input id="cn" value="'+D.cfg.shop+'"><label>Rate (Rs per kg/liter)</label><input id="rt" type="number" value="'+D.cfg.rate+'"><label>Cycle ki aakhri tareekh (10 likhein = 11 se 10 tak)</label><input id="cd" type="number" min="1" max="28" value="'+D.cfg.cycleDay+'"><label>Dukaandar ka WhatsApp number</label><input id="pd" type="tel" inputmode="tel" placeholder="03xx xxxxxxx" value="'+D.cfg.phoneD+'"><label>Customer ka WhatsApp number</label><input id="pc" type="tel" inputmode="tel" placeholder="03xx xxxxxxx" value="'+D.cfg.phoneC+'"><label>Naya PIN (khali chhorein to purana rahe)</label><input id="np" type="password" inputmode="numeric" maxlength="6" autocomplete="off">'+syncField()+'<button class="btn p" style="width:100%" onclick="saveCfg()">Save</button><button class="btn g" style="width:100%;margin-top:8px" onclick="logout()">🔒 Lock / role badlein</button>';$('#ov').classList.add('on')}
+async function saveCfg(){D.cfg.shop=$('#cn').value||def.shop;D.cfg.rate=+$('#rt').value||240;D.cfg.cycleDay=Math.min(28,Math.max(1,+$('#cd').value||10));D.cfg.phoneD=$('#pd').value.trim();D.cfg.phoneC=$('#pc').value.trim();const np=($('#np').value||'').replace(/\D/g,'');if(np){if(np.length<4){toast('PIN 4-6 digit ka ho');return}D.cfg[me==='Dukaan'?'pinD':'pinC']=await hash(room+me+np)}save();const rm=$('#rm');if(rm){const v=rm.value.replace(/[^A-Za-z0-9_-]/g,'');if(v&&v.length<8){toast('Code kam az kam 8 harf/number ka ho');return}room=v;localStorage.setItem('ayan-milk-room',v)}
+ pushCfg();closeS();draw();toast('Save ho gaya');pull()}
+function wa(r){const L=r?rl():days(off),t=tf(L),a=L[0],b=L[L.length-1],f=x=>fmt(new Date(x+'T00:00'),{day:'numeric',month:'short'});let m='*'+D.cfg.shop+'* – hisab\n'+f(a)+' se '+f(b)+'\n';R.forEach(x=>{m+='\n'+x.name+' ('+x.sub+'): '+kgT(t[x.k].kg)+' = '+rs(t[x.k].kg*D.cfg.rate)+' ('+t[x.k].n+' din'+(t[x.k].x.length?', nahi gaya '+t[x.k].x.length+' din':'')+')'});m+='\n\n*Kul: '+rs(t.tot)+'*';window.open(waUrl(m),'_blank')}
+const other=()=>me==='Dukaan'?D.cfg.phoneC:D.cfg.phoneD;
+function num(p){p=(p||'').replace(/\D/g,'');if(p.startsWith('00'))p=p.slice(2);else if(p.startsWith('0'))p='92'+p.slice(1);return p}
+const waUrl=m=>'https://wa.me/'+num(other())+'?text='+encodeURIComponent(m);
+let nbT;function notify(d,k,a){const r=R.find(x=>x.k===k),s=get(d,k),who=me==='Dukaan'?'Customer':'Dukaandar';
+ pendMsg='🥛 *'+D.cfg.shop+'*\n'+fmt(new Date(d+'T00:00'),{day:'numeric',month:'short'})+' – '+r.name+' ('+r.sub+')\n'+(a==='stamp'?'✔ Doodh '+kgT(s.kg)+' diya gaya':a==='x'?'✕ Aaj doodh nahi gaya':'⚠ Is din ka stamp hata diya gaya')+'\nStamp: '+me+' · '+tm(Date.now());
+ const n=$('#nb'),has=num(other()).length>=10;n.innerHTML='<span>'+(has?'📲 '+who+' ko message bhejein?':'Message ke liye '+who+' ka number Settings mein daalein')+'</span>'+(has?'<button class="btn w" onclick="window.open(waUrl(pendMsg),\'_blank\');hideNb()">Bhejein</button>':'<button class="btn p" onclick="hideNb();openCfg()">Settings</button>')+'<button class="ib" style="width:34px;height:34px" onclick="hideNb()">✕</button>';n.classList.add('on');clearTimeout(nbT);nbT=setTimeout(hideNb,20000)}
+function hideNb(){$('#nb').classList.remove('on')}
+function addLog(d,k,a,kg){const e={d,k,a,kg,by:me,ts:Date.now()};(D.log=D.log||[]).push(e);save();push('POST','/log',e)}
+function hist(d,k){const L=(D.log||[]).filter(e=>e.d===d&&e.k===k).sort((a,b)=>b.ts-a.ts);return L.length?'<h3>Itihaas (kisne kya kiya)</h3><div class="hist mut">'+L.map(e=>'<div>'+new Date(e.ts).toLocaleString([],{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+' · <b>'+e.by+'</b> · '+(e.a==='d'?'✔ '+kgT(e.kg)+' lagaya':e.a==='x'?'✕ nahi gaya':'🗑 stamp hata diya')+'</div>').join('')+'</div>':''}
+function rl(){const a=[];if(!rf||!rt)return a;for(let d=new Date(rf+'T00:00');ds(d)<=rt&&a.length<400;d.setDate(d.getDate()+1))a.push(ds(d));return a}
+function setR(n){const e=new Date(),b=new Date();b.setDate(e.getDate()-n+1);rf=ds(b);rt=ds(e);draw()}
+function custom(){if(!rf){const e=new Date(),b=new Date();b.setDate(e.getDate()-14);rf=ds(b);rt=ds(e)}const L=rl(),t=tf(L);
+ return'<h3>Custom hisab (10 / 15 / koi bhi din)</h3><div class="card"><div class="chips" style="justify-content:flex-start;margin-top:0"><button class="chip" onclick="setR(10)">10 din</button><button class="chip" onclick="setR(15)">15 din</button><button class="chip" onclick="setR(30)">30 din</button></div><div class="btns"><div><label>Se</label><input type="date" value="'+rf+'" max="'+today()+'" onchange="rf=this.value;draw()"></div><div><label>Tak</label><input type="date" value="'+rt+'" max="'+today()+'" onchange="rt=this.value;draw()"></div></div>'+R.map(x=>'<div class="row" style="margin:6px 0"><div class="dot" style="background:'+x.c+'">'+x.l+'</div><div class="n">'+x.name+'<div class="mut">'+kgT(t[x.k].kg)+' · '+t[x.k].n+' din</div></div><div class="v">'+rs(t[x.k].kg*D.cfg.rate)+'</div></div>').join('')+'<div class="row" style="border-top:1px solid var(--bd);padding-top:8px"><b class="n">Kul ('+L.length+' din)</b><div class="v">'+rs(t.tot)+'</div></div><div class="btns" style="margin-top:10px"><button class="btn p" onclick="pdf()">📄 PDF report</button><button class="btn w" onclick="wa(1)">📲 WhatsApp</button></div></div>'}
+function pdf(){const L=rl(),t=tf(L),c=D.cfg,f=x=>fmt(new Date(x+'T00:00'),{day:'numeric',month:'long',year:'numeric'});
+ $('#print').innerHTML='<h1>'+c.shop+' – Doodh Hisab Report</h1><p>'+f(rf)+' se '+f(rt)+' ('+L.length+' din) · Rate Rs '+c.rate+'/kg<br>Dukaan: '+(c.phoneD||'—')+' · Customer: '+(c.phoneC||'—')+'</p><table><tr><th>Tareekh</th>'+R.map(x=>'<th>'+x.name+' ('+x.sub+')</th>').join('')+'</tr>'+L.map(d=>'<tr><td>'+fmt(new Date(d+'T00:00'),{day:'numeric',month:'short',weekday:'short'})+'</td>'+R.map(x=>{const s=get(d,x.k);return'<td>'+(!s?'—':s.s==='d'?'✔ '+kgT(s.kg)+' ('+s.by+')':'✕ Nahi gaya ('+s.by+')')+'</td>'}).join('')+'</tr>').join('')+'</table><h2>Khulasa</h2><table>'+R.map(x=>'<tr><td>'+x.name+' ('+x.sub+')</td><td>'+kgT(t[x.k].kg)+' · '+t[x.k].n+' din</td><td>'+rs(t[x.k].kg*c.rate)+'</td></tr>').join('')+'<tr><th>Kul</th><th>'+kgT(t.a.kg+t.b.kg)+'</th><th>'+rs(t.tot)+'</th></tr></table><p>Report '+new Date().toLocaleString()+' ko banayi gayi.</p>';
+ toast('Print khulne par "Save as PDF" chunein');setTimeout(()=>window.print(),400)}
+async function hash(x){try{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(x));return[...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join('')}catch(e){let h=5381;for(const c of x)h=(h*33^c.charCodeAt(0))>>>0;return'f'+h}}
+function gate(){const g=$('#gate');
+ if(FIREBASE_URL&&!room){if(gs!=='code'){gs='code';g.className='gate on';g.innerHTML='<div class="gc"><div class="logo">🥛</div><h2>Shared code</h2><p class="mut">Dono phones par ek hi code (8+ harf/number)</p><input id="rm2" autocapitalize="off" autocomplete="off"><button class="btn p" onclick="setCode()">Aage</button></div>'}return}
+ if(!pulled){if(gs!=='load'){gs='load';g.className='gate on';g.innerHTML='<div class="gc mut">Load ho raha hai…</div>'}return}
+ if(me&&unl===me){gs='';g.className='gate';return}
+ if(gs==='pick'||gs==='pin')return;
+ gs='pick';g.className='gate on';g.innerHTML='<div class="gc"><div class="logo">🥛</div><h2>'+D.cfg.shop+'</h2><p class="mut">Aap kaun hain?</p><button class="btn p" onclick="pickRole(\'Dukaan\')">🏪 Dukaan wala</button><button class="btn g" onclick="pickRole(\'Customer\')">👤 Customer</button></div>'}
+function setCode(){const v=$('#rm2').value.replace(/[^A-Za-z0-9_-]/g,'');if(v.length<8)return toast('Code kam az kam 8 harf/number');room=v;localStorage.setItem('ayan-milk-room',v);gs='';pulled=0;gate();pull();setTimeout(()=>{if(!pulled){pulled=1;gate()}},4000)}
+function pickRole(r){gRole=r;gs='pin';const set=!D.cfg[r==='Dukaan'?'pinD':'pinC'];$('#gate').innerHTML='<div class="gc"><div class="logo">'+(r==='Dukaan'?'🏪':'👤')+'</div><h2>'+r+'</h2><p class="mut">'+(set?'Apna naya PIN banayen (4-6 digit)':'PIN darj karein')+'</p><input id="pn" type="password" inputmode="numeric" maxlength="6" autocomplete="off" onkeydown="if(event.key===\'Enter\')submitPin()"><button class="btn p" onclick="submitPin()">'+(set?'PIN set karein':'Khulein')+'</button><button class="btn g" onclick="gs=\'\';gate()">‹ Wapas</button></div>';$('#pn').focus()}
+async function submitPin(){const v=$('#pn').value.replace(/\D/g,'');if(v.length<4)return toast('PIN 4-6 digit ka ho');const key=gRole==='Dukaan'?'pinD':'pinC',h=await hash(room+gRole+v);
+ if(!D.cfg[key]){D.cfg[key]=h;save();pushCfg()}else if(D.cfg[key]!==h)return toast('Ghalat PIN');
+ me=gRole;localStorage.setItem('ayan-milk-me',me);unl=me;sessionStorage.setItem('ayan-milk-un',me);gs='';gate();draw()}
+function logout(){closeS();hideNb();unl='';me='';sessionStorage.removeItem('ayan-milk-un');localStorage.removeItem('ayan-milk-me');gs='';gate();draw()}
+function backup(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(D)],{type:'application/json'}));a.download='milk-backup-'+today()+'.json';a.click()}
+function restore(i){const f=i.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const x=JSON.parse(r.result);if(!x.days)throw 0;if(!confirm('Maujooda data ki jagah backup aajayega. Theek hai?'))return;D={cfg:{...def,...x.cfg},days:x.days,log:x.log||[]};save();push('PUT','',{cfg:cfgObj(),days:D.days,log:D.log});draw();toast('Restore ho gaya')}catch(e){toast('Ghalat file')}};r.readAsText(f)}
+draw();setStat('off');gate();pull();setTimeout(()=>{if(!pulled){pulled=1;gate()}},4000);setInterval(pull,5000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)pull()});
+</script></body></html>
