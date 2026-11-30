@@ -1,0 +1,17 @@
+{
+  "name": "Ayan Milk Shop – Doodh Stamp Card",
+  "short_name": "Doodh Card",
+  "description": "Daily doodh delivery stamp card aur monthly hisab",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f4c81",
+  "theme_color": "#0f4c81",
+  "lang": "ur-Latn",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
